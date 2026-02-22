@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Social Dashboard - GhostLegacyX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<!-- Splash Screen -->
+<div id="splash-screen" class="screen active">
+<div class="splash-content">
+<div class="logo-icon">&#x1F47B;</div>
+<h1 class="gradient-text">Social Dashboard</h1>
+<p class="subtitle">GhostLegacyX Command Center</p>
+<div class="platform-icons-row">
+<span class="plat-icon twitch-icon">&#x1F7E3;</span>
+<span class="plat-icon yt-icon">&#x1F534;</span>
+<span class="plat-icon kick-icon">&#x1F7E2;</span>
+<span class="plat-icon tt-icon">&#x2B1B;</span>
+</div>
+<button id="enter-btn" class="btn-glow">Launch Dashboard</button>
+</div>
+</div>
+<!-- Main Dashboard -->
+<div id="dashboard-screen" class="screen">
+<header class="dash-header">
+<div class="header-left">
+<span class="header-logo">&#x1F47B;</span>
+<h2>GhostLegacyX</h2>
+</div>
+<nav class="header-nav">
+<button class="nav-btn active" data-tab="overview">Overview</button>
+<button class="nav-btn" data-tab="platforms">Platforms</button>
+<button class="nav-btn" data-tab="highlighter">AI Highlighter</button>
+<button class="nav-btn" data-tab="settings">Settings</button>
+</nav>
+</header>
+<!-- Overview Tab -->
+<div id="tab-overview" class="tab-content active">
+<div class="stats-grid">
+<div class="stat-card twitch-card">
+<div class="stat-header"><span class="plat-dot twitch-dot"></span>Twitch</div>
+<div class="stat-user">GhostLegacyX</div>
+<div class="stat-row"><span>Followers</span><span class="stat-val" id="tw-followers">--</span></div>
+<div class="stat-row"><span>Status</span><span class="stat-val" id="tw-status">Offline</span></div>
+<a href="https://twitch.tv/GhostLegacyX" target="_blank" class="card-link">Visit Channel</a>
+</div>
+<div class="stat-card yt-card">
+<div class="stat-header"><span class="plat-dot yt-dot"></span>YouTube</div>
+<div class="stat-user">GhostLegacyX</div>
+<div class="stat-row"><span>Subscribers</span><span class="stat-val" id="yt-subs">--</span></div>
+<div class="stat-row"><span>Videos</span><span class="stat-val" id="yt-videos">--</span></div>
+<a href="https://youtube.com/@GhostLegacyX" target="_blank" class="card-link">Visit Channel</a>
+</div>
+<div class="stat-card kick-card">
+<div class="stat-header"><span class="plat-dot kick-dot"></span>Kick</div>
+<div class="stat-user">GhostLegacyX</div>
+<div class="stat-row"><span>Followers</span><span class="stat-val" id="kk-followers">--</span></div>
+<div class="stat-row"><span>Status</span><span class="stat-val" id="kk-status">Offline</span></div>
+<a href="https://kick.com/GhostLegacyX" target="_blank" class="card-link">Visit Channel</a>
+</div>
+<div class="stat-card tt-card">
+<div class="stat-header"><span class="plat-dot tt-dot"></span>TikTok</div>
+<div class="stat-user">GhostLegacyX</div>
+<div class="stat-row"><span>Followers</span><span class="stat-val" id="tt-followers">--</span></div>
+<div class="stat-row"><span>Likes</span><span class="stat-val" id="tt-likes">--</span></div>
+<a href="https://tiktok.com/@GhostLegacyX" target="_blank" class="card-link">Visit Profile</a>
+</div>
+</div>
+<div class="quick-actions">
+<h3>Quick Actions</h3>
+<div class="action-btns">
+<button class="action-btn" onclick="window.open('https://twitch.tv/GhostLegacyX')">&#x1F7E3; Go Live on Twitch</button>
+<button class="action-btn" onclick="window.open('https://youtube.com/@GhostLegacyX')">&#x1F534; YouTube Studio</button>
+<button class="action-btn" id="refresh-stats-btn">&#x1F504; Refresh Stats</button>
+</div>
+</div>
+</div>
+<!-- Platforms Tab -->
+<div id="tab-platforms" class="tab-content">
+<div class="platforms-detail">
+<div class="platform-section">
+<h3><span class="plat-dot twitch-dot"></span> Twitch - GhostLegacyX</h3>
+<div class="platform-info">
+<p>Stream gaming content, interact with chat, and build your community on Twitch.</p>
+<div class="platform-links">
+<a href="https://twitch.tv/GhostLegacyX" target="_blank" class="plat-link twitch-bg">Open Twitch Channel</a>
+<a href="https://dashboard.twitch.tv" target="_blank" class="plat-link twitch-bg">Twitch Dashboard</a>
+</div>
+</div>
+</div>
+<div class="platform-section">
+<h3><span class="plat-dot yt-dot"></span> YouTube - GhostLegacyX</h3>
+<div class="platform-info">
+<p>Upload videos, manage playlists, and grow your YouTube presence.</p>
+<div class="platform-links">
+<a href="https://youtube.com/@GhostLegacyX" target="_blank" class="plat-link yt-bg">Open YouTube Channel</a>
+<a href="https://studio.youtube.com" target="_blank" class="plat-link yt-bg">YouTube Studio</a>
+</div>
+</div>
+</div>
+<div class="platform-section">
+<h3><span class="plat-dot kick-dot"></span> Kick - GhostLegacyX</h3>
+<div class="platform-info">
+<p>Stream on Kick for a new audience and alternative monetization.</p>
+<div class="platform-links">
+<a href="https://kick.com/GhostLegacyX" target="_blank" class="plat-link kick-bg">Open Kick Channel</a>
+</div>
+</div>
+</div>
+<div class="platform-section">
+<h3><span class="plat-dot tt-dot"></span> TikTok - GhostLegacyX</h3>
+<div class="platform-info">
+<p>Create short-form content and reach millions on TikTok.</p>
+<div class="platform-links">
+<a href="https://tiktok.com/@GhostLegacyX" target="_blank" class="plat-link tt-bg">Open TikTok Profile</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- AI Highlighter Tab -->
+<div id="tab-highlighter" class="tab-content">
+<div class="highlighter-container">
+<div class="hl-header">
+<h3>&#x2728; AI Highlighter</h3>
+<p>Select an upload and let AI generate a highlight reel of the best moments.</p>
+</div>
+<div class="hl-source-select">
+<label>Source Platform:</label>
+<select id="hl-platform">
+<option value="twitch">Twitch - GhostLegacyX</option>
+<option value="youtube">YouTube - GhostLegacyX</option>
+<option value="kick">Kick - GhostLegacyX</option>
+<option value="tiktok">TikTok - GhostLegacyX</option>
+</select>
+</div>
+<div class="hl-uploads" id="hl-uploads-list">
+<div class="hl-loading" id="hl-loading">Loading uploads...</div>
+</div>
+<div id="hl-selected-info" class="hl-selected-info hidden">
+<h4 id="hl-selected-title">Selected Upload</h4>
+<p id="hl-selected-desc"></p>
+<button id="hl-generate-btn" class="btn-glow">&#x1F3AC; Generate AI Highlights</button>
+</div>
+<div id="hl-progress" class="hl-progress hidden">
+<div class="hl-progress-bar"><div class="hl-progress-fill" id="hl-progress-fill"></div></div>
+<p id="hl-progress-text">Analyzing content...</p>
+</div>
+<div id="hl-results" class="hl-results hidden">
+<h4>&#x1F3AC; AI-Generated Highlight Reel</h4>
+<div id="hl-highlights-list" class="hl-highlights-list"></div>
+<button id="hl-export-btn" class="btn-glow">&#x1F4E5; Export Highlight Reel</button>
+</div>
+</div>
+</div>
+<!-- Settings Tab -->
+<div id="tab-settings" class="tab-content">
+<div class="settings-container">
+<h3>&#x2699; Settings</h3>
+<div class="setting-group">
+<label>Username</label>
+<input type="text" id="settings-username" value="GhostLegacyX" readonly>
+</div>
+<div class="setting-group">
+<label>Theme</label>
+<select id="settings-theme">
+<option value="dark">Dark Mode</option>
+<option value="light">Light Mode</option>
+<option value="ghost">Ghost Purple</option>
+</select>
+</div>
+<div class="setting-group">
+<label>Auto-Refresh Stats</label>
+<label class="toggle-switch"><input type="checkbox" id="settings-autorefresh" checked><span class="toggle-slider"></span></label>
+</div>
+<div class="setting-group">
+<label>Notifications</label>
+<label class="toggle-switch"><input type="checkbox" id="settings-notif" checked><span class="toggle-slider"></span></label>
+</div>
+<div class="setting-group">
+<label>Preferred Platform</label>
+<select id="settings-preferred">
+<option value="twitch">Twitch</option>
+<option value="youtube">YouTube</option>
+<option value="kick">Kick</option>
+<option value="tiktok">TikTok</option>
+</select>
+</div>
+<button id="save-settings-btn" class="btn-glow">Save Settings</button>
+</div>
+</div>
+</div>
+<div id="toast-container"></div>
+<script src="app.js"></script>
+</body>
+</html>
